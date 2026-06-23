@@ -39,6 +39,11 @@ programa {
 
       caso 3:
       escreva("Programa encerrado.")
+
+      se(qtd_livro == 3){
+        escreva("\nLimite excedido.")
+        pare
+      }
     }
     }
   }
